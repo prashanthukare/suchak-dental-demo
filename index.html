@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Suchak's Dental Clinic | Manish Nagar, Nagpur</title>
+<meta name="description" content="Dr. Suchak's Dental Clinic, Manish Nagar, Nagpur. Book a dental appointment on WhatsApp.">
+<style>
+:root{--teal:#0e7c86;--teal-d:#0a5c64;--mint:#e6f4f3;--ink:#16303a;--mut:#5b7078;--wa:#25d366;--wa-d:#128c4a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e3eceb;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:18px;color:var(--teal-d);display:flex;align-items:center;gap:8px}
+.logo span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;font-size:16px}
+nav a{margin-left:22px;font-size:15px;color:var(--mut)}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer}
+.btn-wa{background:var(--wa);color:#063;}
+.btn-wa:hover{background:#1fbd5a}
+.btn-o{border:2px solid var(--teal);color:var(--teal)}
+.hero{background:linear-gradient(135deg,var(--mint),#fff 70%);padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:#fff;border:1px solid #cfe5e3;color:var(--teal-d);padding:4px 14px;border-radius:999px;font-size:13px;margin-bottom:16px}
+h1{font-size:42px;line-height:1.15;color:var(--ink);margin-bottom:16px}
+h1 em{font-style:normal;color:var(--teal)}
+.hero p{color:var(--mut);font-size:18px;margin-bottom:26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(14,124,134,.12);padding:26px}
+.card h3{margin-bottom:12px;color:var(--teal-d)}
+.card li{list-style:none;padding:8px 0;border-bottom:1px solid #eef3f3;font-size:15px}
+.card li:last-child{border:0}
+section{padding:64px 0}
+.alt{background:#f6fbfa}
+h2{font-size:30px;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#fff;border:1px solid #e3eceb;border-radius:14px;padding:22px}
+.svc .ic{width:40px;height:40px;border-radius:12px;background:var(--mint);margin-bottom:10px;position:relative}.svc .ic:after{content:"";position:absolute;left:13px;top:13px;width:14px;height:14px;border-radius:50%;background:var(--teal)}
+.svc h4{margin-bottom:4px}
+.svc p{color:var(--mut);font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.about ul{list-style:none}
+.about li{padding:6px 0 6px 26px;position:relative}
+.about li:before{content:"\2713";position:absolute;left:0;color:var(--teal);font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.step b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;margin-bottom:8px}
+.step p{color:var(--mut);font-size:15px}
+form{background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(14,124,134,.12);padding:28px;max-width:560px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #cfdcdb;border-radius:10px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
+form .btn{width:100%;margin-top:20px;display:flex;justify-content:center;align-items:center;gap:8px}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.err{color:#b3261e;font-size:13px;margin-top:6px;display:none}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.info p{margin-bottom:12px}
+.info b{display:block;color:var(--teal-d);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+footer{background:var(--ink);color:#b9cbd0;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;background:var(--wa);color:#063;font-weight:700;padding:14px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:20}
+@media(max-width:800px){
+nav{display:none}
+.hero .wrap,.about,.book{grid-template-columns:1fr}
+.grid,.steps{grid-template-columns:1fr}
+h1{font-size:32px}
+.hero{padding:40px 0}
+section{padding:44px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><span>&#9679;</span>Dr. Suchak's Dental Clinic</a>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#how">How it works</a><a href="#book">Book</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div id="top" class="hero"><div class="wrap">
+<div>
+<span class="tag">Manish Nagar, Nagpur</span>
+<h1>Healthy teeth, <em>gentle care</em>, close to home.</h1>
+<p>Fill in your name, age and dental problem. Your message opens in WhatsApp, ready to send to the clinic.</p>
+<div class="cta"><a class="btn btn-wa" href="#book">Book on WhatsApp</a><a class="btn btn-o" href="tel:+919890213666">Call the clinic</a></div>
+</div>
+<div class="card">
+<h3>Clinic at a glance</h3>
+<ul>
+<li><b>Dentist:</b> Dr. Jitendra Suchak, BDS</li>
+<li><b>Area:</b> Manish Nagar, Somalwada, Nagpur 440015</li>
+<li><b>Days:</b> Monday to Saturday</li>
+<li><b>Phone:</b> +91 98902 13666</li>
+</ul>
+</div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2>Dental services</h2>
+<p class="sub">Common treatments listed for the clinic on public directories. Please confirm what is available when you book.</p>
+<div class="grid">
+<div class="svc"><div class="ic"></div><h4>Check-up and cleaning</h4><p>Routine exam and teeth cleaning.</p></div>
+<div class="svc"><div class="ic"></div><h4>Root canal (endodontics)</h4><p>Treatment for deep decay and tooth pain.</p></div>
+<div class="svc"><div class="ic"></div><h4>Crowns</h4><p>Caps to restore a damaged tooth.</p></div>
+<div class="svc"><div class="ic"></div><h4>Braces</h4><p>Straightening of crooked or crowded teeth.</p></div>
+<div class="svc"><div class="ic"></div><h4>Teeth bleaching</h4><p>Whitening for a brighter smile.</p></div>
+<div class="svc"><div class="ic"></div><h4>Tooth pain consultation</h4><p>Tell us the problem and we will guide you on the visit.</p></div>
+</div></div></section>
+
+<section id="about" class="alt"><div class="wrap about">
+<div>
+<h2>About the clinic</h2>
+<p class="sub">A neighbourhood dental clinic in Manish Nagar.</p>
+<p>Dr. Jitendra Suchak is a dentist (BDS) and is listed as a consulting endodontist on the Nagpur dentist directory. He is a member of the Indian Dental Association according to a public doctor listing.</p>
+</div>
+<div>
+<ul>
+<li>Located above Reliance Fresh, Jayanti Mansion-3, Manish Nagar</li>
+<li>Open Monday to Saturday</li>
+<li>Appointments by WhatsApp or phone</li>
+<li>Short message, quick reply, no app needed</li>
+</ul>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How booking works</h2>
+<p class="sub">Three simple steps, under a minute.</p>
+<div class="steps">
+<div class="step"><b>1</b><h4>Fill the form</h4><p>Your name, age and the dental problem.</p></div>
+<div class="step"><b>2</b><h4>Tap send</h4><p>WhatsApp opens with your message already written.</p></div>
+<div class="step"><b>3</b><h4>Get a reply</h4><p>The clinic confirms your appointment time on WhatsApp.</p></div>
+</div></div></section>
+
+<section id="book" class="alt"><div class="wrap book">
+<div class="info">
+<h2>Book an appointment</h2>
+<p class="sub">Fill the form and send it straight to the clinic on WhatsApp.</p>
+<p><b>Clinic WhatsApp</b>+91 98902 13666</p>
+<p><b>Timings</b>Mon to Sat. Please confirm the exact time on WhatsApp.</p>
+</div>
+<form id="apt" novalidate>
+<label for="name">Patient name</label>
+<input id="name" name="name" autocomplete="name" placeholder="e.g. Rahul Sharma" required>
+<div class="err" id="e-name">Please enter the patient name.</div>
+<label for="age">Age</label>
+<input id="age" name="age" type="number" inputmode="numeric" min="1" max="120" placeholder="e.g. 28" required>
+<div class="err" id="e-age">Please enter a valid age.</div>
+<label for="prob">Dental problem</label>
+<select id="prob">
+<option value="">Select a problem</option>
+<option>Tooth pain</option><option>Cavity / decay</option><option>Gum bleeding or swelling</option><option>Cleaning / check-up</option><option>Root canal</option><option>Braces / alignment</option><option>Whitening</option><option>Broken or missing tooth</option><option>Other</option>
+</select>
+<label for="more">Details (optional)</label>
+<textarea id="more" rows="3" placeholder="Since when, any swelling, preferred day or time"></textarea>
+<div class="err" id="e-prob">Please select or describe the problem.</div>
+<button class="btn btn-wa" type="submit">Send on WhatsApp</button>
+<p class="note">This opens WhatsApp with your message ready. Nothing is sent until you press send there.</p>
+</form>
+</div></section>
+
+<section id="contact"><div class="wrap book">
+<div class="info">
+<h2>Visit or call</h2>
+<p><b>Address</b>F-09, Jayanti Mansion-3, Above Reliance Fresh, Manish Nagar, Somalwada, Nagpur 440015</p>
+<p><b>Phone</b><a href="tel:+919890213666">+91 98902 13666</a></p>
+<p><a class="btn btn-o" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dr+Suchak%27s+Dental+Clinic+Manish+Nagar+Nagpur">Open in Google Maps</a></p>
+</div>
+<div class="card"><h3>Before you visit</h3><ul><li>Message first so the clinic can confirm a time</li><li>Bring old dental reports or X-rays if you have them</li><li>Tell us about any allergies or medicines</li></ul></div>
+</div></section>
+
+<footer><div class="wrap"><div>Dr. Suchak's Dental Clinic, Manish Nagar, Nagpur</div><div>Sample design page. Details taken from public listings.</div></div></footer>
+<a class="float" href="#book">WhatsApp us</a>
+
+<script>
+var CLINIC="919890213666";
+document.getElementById("apt").addEventListener("submit",function(e){
+e.preventDefault();
+var n=document.getElementById("name").value.trim();
+var a=parseInt(document.getElementById("age").value,10);
+var p=document.getElementById("prob").value;
+var m=document.getElementById("more").value.trim();
+var ok=true;
+function s(id,show){document.getElementById(id).style.display=show?"block":"none";if(show)ok=false}
+s("e-name",!n);
+s("e-age",!(a>0&&a<=120));
+s("e-prob",!p&&!m);
+if(!ok)return;
+var t="Hello, I would like to book a dental appointment.\n\nPatient name: "+n+"\nAge: "+a+"\nProblem: "+(p||"Other")+(m?"\nDetails: "+m:"")+"\n\nPlease tell me the available time.";
+window.location.href="https://wa.me/"+CLINIC+"?text="+encodeURIComponent(t);
+});
+</script>
+</body>
+</html>
